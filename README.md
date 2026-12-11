@@ -22,7 +22,7 @@ Sephora Scraper is a **free and open-source** scraper that gets you **unlimited*
   "pricing": { "price": 25.0, "currency": "USD", "is_on_sale": false, "lowest_price": 16.0, "highest_price": 25.0 },
   "rating": 4.54,
   "review_count": 12650,
-  "loves_count": 3250612,
+  "loves_count": 3250661,
   "sku_count": 21,
   "skus": [
     {
