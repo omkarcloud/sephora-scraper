@@ -1,0 +1,12 @@
+services:
+  sephora-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Optional: leave this unset to go out from your own connection, which is all
+      # Sephora needs. From a country with a Sephora site of its own (France, Germany),
+      # Sephora sends you to that site: set a US proxy, a datacenter one is enough.
+      # - SEPHORA_PROXY=http://user:pass@host:port
